@@ -1,3 +1,3 @@
 https://github.com/dywilliams/cse134-hw5
-https://YOUR-HW5-DOMAIN/
-https://YOUR-HW5-DOMAIN/experiments.html
+https://amazing-kitsune-1c9265.netlify.app
+https://amazing-kitsune-1c9265.netlify.app/experiments.html
