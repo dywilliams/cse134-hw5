@@ -1,0 +1,69 @@
+---
+import Footer from "../components/Footer.astro";
+import "../styles/global.css";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Dev Portfolio &amp; Garden (Astro SSG)</title>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>Dev Portfolio &amp; Garden</h1>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="/"><strong>Home</strong></a></li>
+          <li><a href="/projects">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p class="eyebrow"><span>src/pages/index.astro / Dylan Williams</span></p>
+      <h2>Developer headline</h2>
+      <p>Building thoughtful, resilient software and tending a digital garden on the open web.</p>
+      <div class="hero-content">
+        <img
+          src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIj48cmVjdCB3aWR0aD0iMTYwIiBoZWlnaHQ9IjE2MCIgZmlsbD0iI2RjZTVkOCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzFmNDAzMCI+QXZhdGFyPC90ZXh0Pjwvc3ZnPg=="
+          alt="Dylan Williams avatar placeholder"
+          width="160"
+          height="160"
+        />
+        <div class="hero-text">
+          <p>
+            Short bio describing professional background, interests, and the purpose of this portfolio and digital garden. Focused on <b>scalable systems</b>, <i>human-centered design</i>, and <em>standards-compliant engineering</em>.
+          </p>
+          <p><a href="/projects">Explore Projects &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured project</h2>
+      <p class="eyebrow"><span>Selected work / 2026</span></p>
+      <article>
+        <svg width="240" height="120" viewBox="0 0 240 120">
+          <rect width="240" height="120" fill="#dce5d8" stroke="#2f5d46" stroke-width="1" />
+          <text x="120" y="65" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1f4030">Project thumbnail</text>
+        </svg>
+        <h3>Main Project</h3>
+        <div class="pill-group">
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Semantic HTML &amp; CSS</span>
+          <span class="tech-pill">PostgreSQL</span>
+        </div>
+        <p>Brief overview of the main project, the problem it addresses, and its key features.</p>
+        <p><a href="/projects">Case Study &rarr;</a></p>
+      </article>
+    </section>
+  </main>
+
+  <Footer />
+</body>
+</html>
